@@ -294,7 +294,7 @@
         });
     }
 
-    donat('chartJenis', Object.keys(jenis), Object.values(jenis), ['#06b6d4', '#22c55e', '#f59e0b', '#8b5cf6'], true);
+    donat('chartJenis', Object.keys(jenis), Object.values(jenis), ['#22c55e', '#2563eb', '#16a34a', '#0284c7'], true);
     donat('chartStatus', Object.keys(status), Object.values(status),
           ['#f59e0b', '#06b6d4', '#3b82f6', '#22c55e', '#ef4444', '#94a3b8'], false);
 })();
